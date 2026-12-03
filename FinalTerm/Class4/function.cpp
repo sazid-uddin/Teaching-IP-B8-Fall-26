@@ -55,9 +55,9 @@ int main()
 	// triangularNumber(x, y, 'x');
 	// triangularNumber(y, x, 'x');
 
-	// swap(a, b);
-	// cout << "a: " << a << endl;
-	// cout << "b: " << b << endl;
+	swap(a, b);
+	cout << "a: " << a << endl;
+	cout << "b: " << b << endl;
 
 	// swap(b, a);
 	// cout << "a: " << a << endl;

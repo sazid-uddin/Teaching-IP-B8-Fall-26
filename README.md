@@ -37,6 +37,8 @@
 6. [Class 6 - 7 Dec](FinalTerm/Class6/README.md)
 7. [Class 7 - 14 Dec](FinalTerm/Class7/README.md)
 8. [Online Makeup - 16 Dec](FinalTerm/Online_Makeup/README.md)
+9. Class 8 - 21 Dec (Missed, makeup taken on 23 Dec)
+10. [Class 9 - 23 Dec](FinalTerm/Class9/README.md) (Includes makeup for Class 8)
 
 ## Semester: Fall 2026-27 - Course: Introduction to Programming
 
